@@ -8,3 +8,7 @@ sudo usermod -a pi -G dialout
 ```
 
 For the changes to take effect, log out from your user account and log in back again.
+
+```
+picocom -b 1200 -d 7 -p e -f n /dev/ttyS0
+```
