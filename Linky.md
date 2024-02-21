@@ -46,6 +46,10 @@ Autre test avec WiringPi : pas mieux.
 
 #### Mini UART vs PL011 UART
 
+Le mini UART est activé par défaut mais ne fonctionne pas bien car synchronisé sur le CPU : cause du problème ?
+
+Test pour utiliser le PL011 UART.
+
 
 
 
