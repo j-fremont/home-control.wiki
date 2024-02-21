@@ -64,6 +64,7 @@ Il faut ajouter des Device Tree Overlays au /boot/config.txt.
 
 Ils sont dans /boot/overlays.
 
+Cela désactive le Bluetooth mais pas besoin pour ce Rpi.
 
 
 
