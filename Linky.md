@@ -74,12 +74,4 @@ Lire /boot/overlays/README.
 console=serial0,115200 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
 ```
 
-
-
-
-
-
-
-
-
-
+Pas de /dev/ttyAMA0...
