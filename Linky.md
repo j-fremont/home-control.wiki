@@ -66,7 +66,7 @@ Ils sont dans /boot/overlays.
 
 Cela désactive le Bluetooth mais pas besoin pour ce Rpi.
 
-
+Lire /boot/overlays/README.
 
 
 
