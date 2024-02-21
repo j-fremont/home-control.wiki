@@ -1,14 +1,17 @@
 Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Raspberry Pi zero.
 
-# Linky
+## Linky
 
 - HISTORIQUE MODE TIC : 1200 bauds
 - STANDARD MODE TIC : 9600 bauds
 
 
-# Raspberry Pi zero
+## Raspberry Pi zero
 
 Connexion du Rpi avec PiTInfo : https://www.tindie.com/products/hallard/pitinfo/.
+
+![pictures/ESP-01-Pin-Out.png](https://github.com/j-fremont/home-control/blob/main/pictures/ESP-01-Pin-Out.png)
+
 
 
 
