@@ -42,6 +42,8 @@ IMAX 090 H
 PAPP 0
 ```
 
+Autre test avec WiringPi : pas mieux.
+
 #### Mini UART vs PL011 UART
 
 
