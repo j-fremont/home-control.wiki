@@ -1,19 +1,21 @@
-```mermaid
-sequenceDiagram
-    participant Alice
-    participant Bob
-    Alice->>John: Hello John, how are you?
-    loop Healthcheck
-        John->>John: Fight against hypochondria
-    end
-    Note right of John: Rational thoughts <br/>prevail!
-    John-->>Alice: Great!
-    John->>Bob: How about you?
-    Bob-->>John: Jolly good!
-```
+Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Raspberry Pi zero.
+
+# Linky
 
 - HISTORIQUE MODE TIC : 1200 bauds
 - STANDARD MODE TIC : 9600 bauds
+
+
+# Raspberry Pi zero
+
+Connexion du Rpi avec PiTInfo : https://www.tindie.com/products/hallard/pitinfo/.
+
+
+
+
+
+
+
 
 ```
 ls -l /dev/tty*
