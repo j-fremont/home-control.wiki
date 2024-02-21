@@ -83,3 +83,18 @@ En
 ```
 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
 ```
+
+#### Infos TIC
+
+En tarif base.
+
+- ADCO : Adresse du compteur
+- OPTARIF : Option tarifaire choisie
+- ISOUSC : Intensité souscrite
+- BASE : Index option Base
+- PTEC : Période Tarifaire en cours
+- IINST : Intensité Instantanée 
+- IMAX : Intensité maximale appelée
+- PAPP : Puissance apparente
+- HHPHC : Horaire Heures Pleines Heures Creuses
+- MOTDETAT : Mot d'état du compteur
