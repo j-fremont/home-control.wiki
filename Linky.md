@@ -58,6 +58,8 @@ Autre test avec WiringPi : pas mieux.
 
 Le mini UART est activé par défaut mais ne fonctionne pas bien car synchronisé sur le CPU : cause du problème ?
 
+https://di-marco.net/blog/it/2020-06-06-raspberry_pi_3_4_and_0_w_serial_port_usage/
+
 ###### Test pour utiliser le PL011 UART.
 
 Il faut ajouter des Device Tree Overlays au /boot/config.txt.
