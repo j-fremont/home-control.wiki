@@ -1,3 +1,11 @@
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+
 - HISTORIQUE MODE TIC : 1200 bauds
 - STANDARD MODE TIC : 9600 bauds
 
