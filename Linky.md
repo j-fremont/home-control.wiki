@@ -70,8 +70,16 @@ Cela désactive le Bluetooth mais pas besoin pour ce Rpi.
 
 Lire /boot/overlays/README.
 
+Pas de /dev/ttyAMA0...
+
+Pour moi, supprimer console=serial0,115200 dans /config:cmdline.txt a suffit.
+
 ```
 console=serial0,115200 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
 ```
 
-Pas de /dev/ttyAMA0...
+En
+
+```
+console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
+```
