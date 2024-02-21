@@ -1,5 +1,7 @@
 Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Raspberry Pi zero.
 
+[Source: ](https://www.hleroy.com/2023/02/recuperer-la-teleinformation-linky-depuis-un-raspberry-pi-avec-python-influxdb-et-grafana/)
+
 ## Linky
 
 - HISTORIQUE MODE TIC : 1200 bauds
@@ -12,23 +14,43 @@ Connexion du Rpi avec PiTInfo : https://www.tindie.com/products/hallard/pitinfo/
 
 ![pitinfo-top.jpg](https://github.com/j-fremont/home-control/blob/main/pictures/pitinfo-top.jpg)
 
-
-
-
-
-
-
-
-
+Le UART sur le Rpi apparaît sur /dev/ttyUSB0. S'ajouter au user group pour y accéder.
 
 ```
 ls -l /dev/tty*
 crw-rw----. 1 root dialout 188, 0 Jan 21 11:05 /dev/ttyUSB0
 sudo usermod -a pi -G dialout
 ```
-
 For the changes to take effect, log out from your user account and log in back again.
+
+Puis lire ce qui arrive sur la liaison série avec picocom.
 
 ```
 sudo picocom -b 1200 -d 7 -p e -f n /dev/ttyS0
 ```
+
+Mais s'arrête après quelques trames...
+
+```
+Type [C-a] [C-h] to see available commands
+Terminal ready
+
+BASE 075550216 *
+PTEC TH.. $
+IINST 008 _
+IMAX 090 H
+PAPP 0
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
