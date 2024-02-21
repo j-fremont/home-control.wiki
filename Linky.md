@@ -42,6 +42,8 @@ IMAX 090 H
 PAPP 0
 ```
 
+#### Mini UART vs PL011 UART
+
 
 
 
