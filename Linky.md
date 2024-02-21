@@ -14,6 +14,16 @@ Connexion du Rpi avec PiTInfo : https://www.tindie.com/products/hallard/pitinfo/
 
 ![pitinfo-top.jpg](https://github.com/j-fremont/home-control/blob/main/pictures/pitinfo-top.jpg)
 
+#### Activation de la liaison série du Rpi
+
+Via raspi-config.
+
+Ou en ajoutant dans /boot/config.txt.
+
+```
+enable_uart=1
+```
+
 Le UART sur le Rpi apparaît sur /dev/ttyUSB0. S'ajouter au user group pour y accéder.
 
 ```
@@ -48,8 +58,11 @@ Autre test avec WiringPi : pas mieux.
 
 Le mini UART est activé par défaut mais ne fonctionne pas bien car synchronisé sur le CPU : cause du problème ?
 
-Test pour utiliser le PL011 UART.
+###### Test pour utiliser le PL011 UART.
 
+Il faut ajouter des Device Tree Overlays au /boot/config.txt.
+
+Ils sont dans /boot/overlays.
 
 
 
