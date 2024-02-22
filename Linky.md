@@ -72,7 +72,7 @@ Lire /boot/overlays/README.
 
 Pas de /dev/ttyAMA0...
 
-Pour moi, supprimer console=serial0,115200 dans /config:cmdline.txt a suffit.
+Pour moi, supprimer console=serial0,115200 dans /config:cmdline.txt a suffit. Voir https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/.
 
 ```
 console=serial0,115200 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
