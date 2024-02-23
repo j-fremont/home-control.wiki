@@ -98,3 +98,10 @@ En tarif base.
 - PAPP : Puissance apparente
 - HHPHC : Horaire Heures Pleines Heures Creuses
 - MOTDETAT : Mot d'état du compteur
+
+## InfluxDB
+
+```
+pip install influxdb-client --break-system-packages
+```
+
