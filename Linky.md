@@ -55,18 +55,18 @@ PAPP 0
 ```
 
 > L'affichage s'arrêtait après quelques trames. Une première piste a mis en doute l'utliisation du Mini UART (UART par défaut du Raspberrry) qui semble peu performant car synchronisé sur le CPU du Raspberry. Une tentative a été faite d'utiliser le PL011 UART à la place (https://di-marco.net/blog/it/2020-06-06-raspberry_pi_3_4_and_0_w_serial_port_usage/) sans succès. Il faut en fait supprimer "console=serial0,115200" dans /boot/cmdline.txt (https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/).
+>
+> ```
+> console=serial0,115200 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
+> ```
+>
+> En
+> 
+> ```
+> console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
+> ```
 
-```
-console=serial0,115200 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
-```
-
-En
-
-```
-console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
-```
-
-#### Infos TIC
+#### Informations en sortie de la TIC
 
 En tarif base.
 
