@@ -1,4 +1,4 @@
-Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Raspberry Pi zero.
+Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Raspberry Pi Zéro W.
 
 [Source: ](https://www.hleroy.com/2023/02/recuperer-la-teleinformation-linky-depuis-un-raspberry-pi-avec-python-influxdb-et-grafana/)
 
@@ -9,17 +9,19 @@ On utilise les bornes de la Télé-Information Client (TIC) du compteur Linky si
 Il y a deux modes de transmission sur la TIC, qui émettent à deux vitesses différentes.
 - HISTORIQUE MODE TIC : 1200 bauds
 - STANDARD MODE TIC : 9600 bauds
+
 Le mode est configurable par le menu du compteur. 
 
+## Raspberry Pi Zéro W
 
-
-## Raspberry Pi zero
-
-Connexion du Rpi avec PiTInfo : https://www.tindie.com/products/hallard/pitinfo/.
+On connecte le Raspberry à la TIC du compteur avec le module PiTInfo (https://www.tindie.com/products/hallard/pitinfo/).
 
 ![pitinfo-top.jpg](https://github.com/j-fremont/home-control/blob/main/pictures/pitinfo-top.jpg)
 
-#### Activation de la liaison série du Rpi
+
+
+
+#### Activation de la liaison série du Raspberry
 
 Via raspi-config.
 
@@ -42,11 +44,7 @@ Puis lire ce qui arrive sur la liaison série avec picocom.
 
 ```
 sudo picocom -b 1200 -d 7 -p e -f n /dev/ttyS0
-```
 
-Mais s'arrête après quelques trames...
-
-```
 Type [C-a] [C-h] to see available commands
 Terminal ready
 
@@ -56,6 +54,9 @@ IINST 008 _
 IMAX 090 H
 PAPP 0
 ```
+
+
+
 
 Autre test avec WiringPi : pas mieux.
 
