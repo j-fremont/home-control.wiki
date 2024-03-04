@@ -1,6 +1,6 @@
 Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Raspberry Pi Zéro W.
 
-[Source: ](https://www.hleroy.com/2023/02/recuperer-la-teleinformation-linky-depuis-un-raspberry-pi-avec-python-influxdb-et-grafana/)
+[Source](https://www.hleroy.com/2023/02/recuperer-la-teleinformation-linky-depuis-un-raspberry-pi-avec-python-influxdb-et-grafana/)
 
 ## Compteur Linky
 
@@ -31,11 +31,12 @@ Ou en ajoutant dans /boot/config.txt.
 enable_uart=1
 ```
 
-Le UART sur le Rpi apparaît sur /dev/ttyUSB0. S'ajouter au user group pour y accéder.
+Le UART sur le Raspberry apparaît sur /dev/ttyS0. S'ajouter au user group pour y accéder.
 
 ```
 ls -l /dev/tty*
-crw-rw----. 1 root dialout 188, 0 Jan 21 11:05 /dev/ttyUSB0
+crw-rw----. 1 root dialout 188, 0 Jan 21 11:05 /dev/ttyS0
+...
 sudo usermod -a pi -G dialout
 ```
 For the changes to take effect, log out from your user account and log in back again.
@@ -44,10 +45,8 @@ Puis lire ce qui arrive sur la liaison série avec picocom.
 
 ```
 sudo picocom -b 1200 -d 7 -p e -f n /dev/ttyS0
-
 Type [C-a] [C-h] to see available commands
 Terminal ready
-
 BASE 075550216 *
 PTEC TH.. $
 IINST 008 _
@@ -55,30 +54,7 @@ IMAX 090 H
 PAPP 0
 ```
 
-
-
-
-Autre test avec WiringPi : pas mieux.
-
-#### Mini UART vs PL011 UART
-
-Le mini UART est activé par défaut mais ne fonctionne pas bien car synchronisé sur le CPU : cause du problème ?
-
-https://di-marco.net/blog/it/2020-06-06-raspberry_pi_3_4_and_0_w_serial_port_usage/
-
-###### Test pour utiliser le PL011 UART.
-
-Il faut ajouter des Device Tree Overlays au /boot/config.txt.
-
-Ils sont dans /boot/overlays.
-
-Cela désactive le Bluetooth mais pas besoin pour ce Rpi.
-
-Lire /boot/overlays/README.
-
-Pas de /dev/ttyAMA0...
-
-Pour moi, supprimer console=serial0,115200 dans /config:cmdline.txt a suffit. Voir https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/.
+> L'affichage s'arrêtait après quelques trames. Une première piste a mis en doute l'utliisation du Mini UART (UART par défaut du Raspberrry) qui semble peu performant car synchronisé sur le CPU du Raspberry. Une tentative a été faite d'utiliser le PL011 UART à la place (https://di-marco.net/blog/it/2020-06-06-raspberry_pi_3_4_and_0_w_serial_port_usage/) sans succès. Il faut en fait supprimer "console=serial0,115200" dans /boot/cmdline.txt (https://spellfoundry.com/2016/05/29/configuring-gpio-serial-port-raspbian-jessie-including-pi-3-4/).
 
 ```
 console=serial0,115200 console=tty1 root=PARTUUID=d9cb61b9-02 rootfstype=ext4 fsck.repair=yes rootwait cfg80211.ieee80211_regdom=FR
