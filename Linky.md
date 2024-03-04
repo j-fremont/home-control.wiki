@@ -2,10 +2,15 @@ Remonter les informations de la TIC d'un compteur Linky dans InfluxDB, via un Ra
 
 [Source: ](https://www.hleroy.com/2023/02/recuperer-la-teleinformation-linky-depuis-un-raspberry-pi-avec-python-influxdb-et-grafana/)
 
-## Linky
+## Compteur Linky
 
+On utilise les bornes de la Télé-Information Client (TIC) du compteur Linky situées sous le capot du compteur à gauche. Pour la transmission de données, il faut utiliser les deux bornes I1 et I2 situées à gauche.
+
+Il y a deux modes de transmission sur la TIC, qui émettent à deux vitesses différentes.
 - HISTORIQUE MODE TIC : 1200 bauds
 - STANDARD MODE TIC : 9600 bauds
+Le mode est configurable par le menu du compteur. 
+
 
 
 ## Raspberry Pi zero
