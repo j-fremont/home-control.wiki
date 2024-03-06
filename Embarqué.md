@@ -22,9 +22,10 @@ echo $PWD
 > ```
 > sudo apt install gobjc++
 > ```
-> Il manque ensuite makeinfo.
+> Il manque ensuite makeinfo, help2man.
 > ```
 > sudo apt-get install texinfo
+> sudo apt-get install help2man
 > ```
 
 
