@@ -22,11 +22,12 @@ echo $PWD
 > ```
 > sudo apt install gobjc++
 > ```
-> Il manque ensuite makeinfo, help2man, libtool.
+> Il manque ensuite makeinfo, help2man, libtool & ncurses.
 > ```
 > sudo apt install texinfo
 > sudo apt install help2man
 > sudo apt install libtool-bin libtool-doc
+> sudo apt install ncurses-dev
 > ```
 
 
