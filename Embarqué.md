@@ -14,8 +14,17 @@ echo $PWD
 ./configure --prefix=${PWD}
 ```
 
+> Il manque un compilateur C++.
 > ```
 > configure: error: C compiler cannot create executables
+> ```
+> L'installer avec.
+> ```
+> sudo apt install gobjc++
+> ```
+> Il manque ensuite makeinfo.
+> ```
+> sudo apt-get install texinfo
 > ```
 
 
