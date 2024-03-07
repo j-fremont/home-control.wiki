@@ -1,5 +1,7 @@
 Voir https://hechao.li/2021/12/20/Boot-Raspberry-Pi-4-Using-uboot-and-Initramfs/.
 
+#### Toolchain
+
 ```
 ./boostrap
 ```
@@ -35,11 +37,18 @@ make
 make install
 export PATH="${PWD}/bin:${PATH}"
 ```
+
 ```
-make
-make install
-export PATH="${PWD}/bin:${PATH}"
+ct-ng aarch64-rpi4-linux-gnu
+ct-ng build
 ```
+
+> no usable python found.
+> ```
+> sudo apt install python-dev-is-python3
+> ```
+
+#### Bootloader
 
 
 
