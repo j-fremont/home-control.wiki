@@ -30,4 +30,16 @@ echo $PWD
 > sudo apt install ncurses-dev
 > ```
 
+```
+make
+make install
+export PATH="${PWD}/bin:${PATH}"
+```
+```
+make
+make install
+export PATH="${PWD}/bin:${PATH}"
+```
+
+
 
