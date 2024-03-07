@@ -52,6 +52,13 @@ ct-ng build
 
 ```
 git clone https://source.denx.de/u-boot/u-boot.git
+...
+make
 ```
+
+> openssl/evp.h: Aucun fichier ou dossier de ce nom
+> ```
+> sudo apt install libssl-dev
+> ```
 
 
