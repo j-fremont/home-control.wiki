@@ -61,4 +61,10 @@ make
 > sudo apt install libssl-dev
 > ```
 
+Pour récupérer bootcode.cin et start.elf.
+
+```
+git clone https://github.com/raspberrypi/firmware.git
+```
+
 
