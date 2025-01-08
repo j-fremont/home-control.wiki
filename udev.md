@@ -14,7 +14,14 @@ Lorsque udev reçoit un événement noyau, il utilise une base de règles et app
 
 /dev contient les device nodes.
 
+On créé des device nodes manuellement avec:
 
+```
+mknod
+rmnod
+```
+
+Ou automatiquement avec udev.
 
 # Sources
 + https://www.linuxembedded.fr/2015/05/une-introduction-a-udev
