@@ -1,3 +1,15 @@
+```
+lsmode
+insmode
+rmmod
+modinfo
+```
+
+```
+cat /etc/modules
+less /proc/modules
+```
+
 Compiler un module.
 
 Il faut compiler le module avec les sources du noyau sur lequel on va insérer le module.
