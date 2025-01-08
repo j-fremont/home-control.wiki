@@ -10,6 +10,10 @@ Lorsque udev reçoit un événement noyau, il utilise une base de règles et app
 + /run/udev/rules.d/*.rules (règles volatiles, généralement créées par d'autres règles),
 + /lib/udev/rules.d/*.rules (règles fourni par la distribution).
 
+# Device nodes
+
+/dev contient les device nodes.
+
 
 
 # Sources
