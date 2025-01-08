@@ -14,6 +14,11 @@ Lorsque udev reçoit un événement noyau, il utilise une base de règles et app
 
 /dev contient les device nodes.
 
+Un device node:
++ un type (caracter, loop...)
++ un major number (numéro du driver)
++ un minor number (numéro du node d'un même driver)
+
 On créé des device nodes manuellement avec:
 
 ```
