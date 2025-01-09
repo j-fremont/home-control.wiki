@@ -14,3 +14,6 @@ Type de bus
 Monter un disque au démarrage dans /etc/fstab
 
 
+# Sources
++ https://dev.to/mrvym/disque-dur-sas-sata-scsi-ou-ide-59h6
+
