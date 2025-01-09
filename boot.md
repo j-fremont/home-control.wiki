@@ -37,4 +37,28 @@ start.elf lance le kernel, se base sur les .dtb
 
 
 
+
+
+# Démarrage
+
+## Monter un disque
+
+Dans /etc/fstab
+
+## Lancer un programme
+
+Dans /etc/init.d
+
+```
+sudo touch /etc/init.d/MyProg
+sudo chmod +x /etc/init.d/MyProg
+```
+
+Dans /etc/init.d/MyProg
+
+```
+#!/bin/bash
+/home/.../MyProg &
+```
+
 # Sources
