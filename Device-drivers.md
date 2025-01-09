@@ -3,6 +3,7 @@
 + lspci (lecture de /proc/bus/pci)
 + lshw
 + lscpu
++ lsblk
 
 
 Savoir si le processeur est 32 ou 64 bits.
