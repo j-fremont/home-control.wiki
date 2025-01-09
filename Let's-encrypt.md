@@ -1,4 +1,10 @@
 
++ CSR (demande)
++ CER/CRT/PEM (certificat)
+ + CER/CRT (certificat chainés)
+ + PEM (certificat chainés dans un même fichier)
++ DER (certificat binaire)
+
 .crt
 .pem
 .cer
