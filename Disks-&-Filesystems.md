@@ -1,11 +1,15 @@
 
-Types de disque
-+ IDE (hd*)
-+ SATA (sd*)
+Types d'interface de disque dur
+
++ SATA Serial Advanced Technology Attachment (sd*). Le plus utilisé aujourd'hui.
++ IDE Integrated Drive Electronics (hd*). Plus ancien.
++ SCSI  Small Computer System Interface. Comme l’IDE, mais avec plus de fonctionnalités et de capacités.
+
+
 
 Type de bus
 + PCI
-+ SCSI
+
 
 Monter un disque au démarrage dans /etc/fstab
 
